@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="cliente"/>
+        <attribute name="authors" value="gustavo.cplima"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-08-26 05:04:54 "/>
+        <attribute name="created" value="Z3VzdGF2by5jcGxpbWE7U0FOMDY3NDQwMVcxMS0xOzIwMjUtMDgtMjY7IjAyOjAwOjM2ICI7MzUwNw=="/>
+        <attribute name="edited" value="Z3VzdGF2by5jcGxpbWE7U0FOMDY3NDQwMVcxMS0xOzIwMjUtMDgtMjY7IjA1OjA0OjU0ICI7MzszNjI0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="feito por Renan"/>
+            <declare name="nome" type="String" array="False" size=""/>
+            <declare name="vip" type="Boolean" array="False" size=""/>
+            <declare name="conta, desconto, tipocliente, valorfinal" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite seu nome&quot;" newline="True"/>
+            <input variable="nome"/>
+            <output expression="&quot;Por favor digite o valor da sua compra em real&quot;" newline="True"/>
+            <input variable="conta"/>
+            <output expression="&quot;voc&#234; &#233; cliente vip? se sim digite 1 se n&#227;o digite 2&quot;" newline="True"/>
+            <input variable="tipocliente"/>
+            <assign variable="vip" expression="tipocliente = 1"/>
+            <if expression="vip">
+                <then>
+                    <output expression="&quot;&#243;timo como vip voc&#234; recebera um valor de 10%&quot;" newline="True"/>
+                    <assign variable="desconto" expression="conta * 0.10"/>
+                    <assign variable="valorfinal" expression="conta - desconto"/>
+                </then>
+                <else>
+                    <assign variable="valorfinal" expression="conta"/>
+                </else>
+            </if>
+            <output expression="&quot;certo &quot; &amp;nome&amp; &quot; o valor a pagar da sua conta &#233; de R$:&quot; &amp;valorfinal" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
